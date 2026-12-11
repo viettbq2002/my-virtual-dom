@@ -28,3 +28,11 @@ textarea,
 select {
   font: inherit;
 }
+#app {
+  padding: 20px 10px;
+}
+
+.list {
+  list-style-type: circle;
+  padding-left: 20px;
+}

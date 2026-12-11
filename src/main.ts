@@ -22,11 +22,16 @@ const testVDom = createElement(
     createElement(
       "h1",
       {
-        class: "header",
+        class: "list_title",
         style: "font-size: 25px",
       },
-      ["What the fuck"],
+      ["Menu"],
     ),
+    createElement("ul", { class: "list" }, [
+      createElement("li", null, ["Coffee"]),
+      createElement("li", null, ["Milk"]),
+      createElement("li", null, ["Tea"]),
+    ]),
     createElement(
       "p",
       {

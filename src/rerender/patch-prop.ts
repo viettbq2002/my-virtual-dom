@@ -13,8 +13,6 @@ export interface VEventHandlers {
   onInput: InputHandler;
 }
 
-export const LISTENER = Symbol.for("listener");
-
 export const attachListener = ($el: HTMLElement, attrKey: string, handler: EventListener) => {
   const eventName = toEventName(attrKey);
   const element = $el as VDomElement;
